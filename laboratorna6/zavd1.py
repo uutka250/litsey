@@ -1,0 +1,17 @@
+import math
+r  = input("Введіть радіус кола: ")
+katet1 = input("Введіть перший катет: ")
+katet2 = input("Введіть другий катет: ")
+itemsCount = input("Введіть кількість предметів: ")
+itemsPerPackage = input("Введіть кількість предметів у одній упаковці: ")
+r = int(r)
+katet1 = int(katet1)
+katet2 = int(katet2)
+itemsCount = int(itemsCount)
+itemsPerPackage = int(itemsPerPackage)
+s = math.pi * r ** 2
+hypotenuse = math.sqrt(katet1 ** 2 + katet2 ** 2)
+packageCount = math.ceil(itemsCount / itemsPerPackage)
+print(f"Площа круга: {s}")
+print(f"Гіпотенуза: {hypotenuse}")
+print(f"Потрібно упаковок: {packageCount}")
